@@ -1,0 +1,6 @@
+Unofficial Local v2 based on Fei-Craft/DS-Bot daebcca3c235384e04d520f774d469cbfd018249.
+Modified src/client/about.js and regenerated client.js (Settings > About label).
+Modified package.json and package-lock.json (local version and packaging).
+Included unmodified upstream NOTICE and LICENSE. No DSH modifications.
+
+Git distribution: updated README.md and package.json metadata, removed development scripts and devDependencies and set private to prevent unintended npm publishing. Plugin runtime files unchanged.
